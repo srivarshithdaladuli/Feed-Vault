@@ -1,73 +1,116 @@
-# FeedVault
+# 🚀 FeedVault
 
-### An AI-powered knowledge platform for collecting, organizing, and discovering information.
+### Turn information into searchable knowledge with AI.
+
+<p align="center">
+  <strong>An open-source AI-powered knowledge platform for collecting, processing, indexing, and discovering information.</strong>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Project-Open%20Source-22c55e?style=for-the-badge" alt="Open Source">
+  <img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="MIT License">
+  <img src="https://img.shields.io/badge/Framework-Next.js%2016-black?style=for-the-badge&logo=next.js" alt="Next.js">
+  <img src="https://img.shields.io/badge/Language-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+</p>
+
+<p align="center">
+  <a href="https://github.com/srivarshithdaladuli/Feed-Vault">GitHub Repository</a> ·
+  <a href="https://github.com/srivarshithdaladuli/Feed-Vault/issues">Report a Bug</a> ·
+  <a href="https://github.com/srivarshithdaladuli/Feed-Vault/pulls">Contribute</a>
+</p>
+
+---
+
+## 🌟 What is FeedVault?
 
 FeedVault is an open-source AI-powered knowledge platform designed to transform contributed information into searchable knowledge.
 
-It combines document processing, artificial intelligence, vector embeddings, and semantic search to help users discover relevant information using natural-language queries.
+It combines document processing, AI embeddings, vector databases, and semantic search to help people discover relevant information through natural-language questions.
 
-Instead of searching only for exact keywords, FeedVault uses semantic similarity to find information based on meaning and context.
+Traditional search often depends on matching exact words. FeedVault uses semantic similarity to find information based on meaning and context.
 
-**Repository:** https://github.com/srivarshithdaladuli/Feed-Vault
+### 💡 The Vision
+
+Build an ecosystem where valuable knowledge can be contributed, organized, discovered, and accessed through intelligent search.
 
 ---
 
-## Overview
+## 🎬 How FeedVault Works
 
-Knowledge is everywhere, but finding the right information at the right time can be difficult.
+![FeedVault Animated Workflow](public/feedvault-color-workflow.gif)
 
-FeedVault aims to solve this problem by creating a platform where users can contribute knowledge, process documents, and make information searchable through AI-powered semantic search.
+*From knowledge contribution to AI-powered knowledge discovery.*
 
-The platform is being developed with a contribution-based knowledge system and Bitcoin payment infrastructure.
+### The seven stages
 
-Its long-term vision is to build an open knowledge ecosystem where useful information can be contributed, discovered, and accessed efficiently.
+| Stage | What happens |
+|---|---|
+| 🟦 Contribution | Users submit knowledge and documents |
+| 🔵 Extraction | Text is extracted from supported documents |
+| 🟣 Review | Contributions go through approval and payment checks |
+| 🩷 Chunking | Text is divided into smaller overlapping sections |
+| 🟠 Embeddings | OpenAI generates vector embeddings |
+| 🟢 Indexing | Vectors are stored using Supabase and pgvector |
+| 🟡 Discovery | Users search for relevant information using natural language |
 
-## Key Features
+---
 
-### 1. Knowledge Contributions
-- Submit knowledge to the platform.
-- Support different contribution types, including text, research, URLs, and documents.
-- Contribution approval workflow.
-- Track contribution and payment statuses.
+## ✨ Features
 
-### 2. Document Processing
-- Upload PDF documents.
-- Upload DOC and DOCX documents.
-- Upload TXT files.
-- Extract text from supported documents.
-- Store uploaded documents in private Supabase Storage.
-- Track document processing status and errors.
+### 📚 Knowledge Contributions
+- Text, research, URL, and document contribution types.
+- Contribution records and status tracking.
+- Administrative approval workflow.
 
-### 3. AI-Powered Knowledge Indexing
-- Generate text embeddings using OpenAI.
-- Convert extracted document content into smaller text chunks.
-- Store vector embeddings in PostgreSQL using pgvector.
-- Support efficient similarity-based retrieval.
+### 📄 Document Processing
+- PDF document uploads.
+- DOC and DOCX document support.
+- TXT document support.
+- Automatic text extraction.
+- Private document storage.
+- Processing status and error tracking.
 
-### 4. Semantic Search
-- Search knowledge using natural-language questions.
-- Retrieve relevant document chunks based on semantic similarity.
-- Return similarity scores.
-- Use OpenAI embeddings and Supabase vector search.
+### 🧠 AI-Powered Indexing
+- OpenAI embedding generation.
+- Text chunking with overlap.
+- Vector storage using PostgreSQL.
+- pgvector similarity search.
+- HNSW vector indexing.
 
-### 5. Bitcoin Payment Infrastructure
+### 🔍 Semantic Search
+- Natural-language search queries.
+- Meaning-based knowledge retrieval.
+- Similarity scoring.
+- Retrieval of relevant document passages.
+
+### ₿ Bitcoin Payment Infrastructure
 - Bitcoin payment records.
-- Testnet payment support.
-- Payment status tracking.
-- Transaction reference storage.
-- Contribution payment verification within the application workflow.
+- Testnet payment workflow.
+- Transaction reference tracking.
+- Payment status management.
 
-**Note:** The current indexing workflow checks payment records in the database. Independent on-chain transaction verification and production payment security still require implementation and testing.
+**Important:** The current indexing workflow checks payment records stored in the database. Independent on-chain verification and complete production payment processing remain future development tasks.
 
-### 6. Authentication and Administration
+### 🔐 Authentication and Security
 - Supabase authentication.
-- User profiles.
-- Role-based administrative indexing workflow.
-- Row Level Security (RLS) on database tables.
+- User profiles and administrative roles.
+- Row Level Security policies.
+- Private document storage.
+- Server-side handling of privileged credentials.
 
 ---
 
-## Technology Stack
+## 🛠️ Technology Stack
+
+<p>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase">
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+</p>
 
 | Technology | Purpose |
 |---|---|
@@ -75,9 +118,9 @@ Its long-term vision is to build an open knowledge ecosystem where useful inform
 | React 19 | User interface |
 | TypeScript | Type safety |
 | Supabase | Authentication, database, and storage |
-| PostgreSQL | Relational database |
-| pgvector | Vector embeddings and similarity search |
-| OpenAI API | AI embeddings |
+| PostgreSQL | Relational data storage |
+| pgvector | Vector similarity search |
+| OpenAI API | AI embedding generation |
 | text-embedding-3-small | Embedding model |
 | Tailwind CSS 4 | Styling |
 | Zod | Input validation |
@@ -85,74 +128,40 @@ Its long-term vision is to build an open knowledge ecosystem where useful inform
 
 ---
 
-## How FeedVault Works
+## 🏗️ System Architecture
 
-The core knowledge processing workflow follows these steps:
+```mermaid
+flowchart TD
+    A["👤 User"] --> B["FeedVault Application"]
+    B --> C["Knowledge Contributions"]
+    B --> D["Document Upload"]
+    C --> E["Approval Workflow"]
+    D --> F["Text Extraction"]
+    E --> G["Payment Record Checks"]
+    F --> G
+    G --> H["Text Chunking"]
+    H --> I["OpenAI Embeddings"]
+    I --> J["Supabase PostgreSQL"]
+    J --> K["pgvector"]
+    K --> L["Semantic Search"]
+    L --> M["Relevant Knowledge Results"]
 
-1. A user contributes knowledge or uploads a supported document.
-2. The application extracts text from the uploaded document.
-3. The contribution goes through an approval workflow.
-4. Eligible approved and payment-confirmed content is processed for indexing.
-5. Extracted text is divided into smaller overlapping chunks.
-6. OpenAI generates vector embeddings for those chunks.
-7. Embeddings and text chunks are stored in PostgreSQL using pgvector.
-8. A user submits a natural-language search query.
-9. The query is converted into an embedding.
-10. Supabase performs vector similarity matching and returns relevant knowledge.
-
-### Architecture
-
-```text
-                 USER
-                  |
-                  v
-             FEEDVAULT
-                  |
-          +-------+-------+
-          |               |
-          v               v
-     CONTRIBUTIONS    DOCUMENT UPLOADS
-          |               |
-          |               v
-          |          TEXT EXTRACTION
-          |               |
-          +-------+-------+
-                  |
-                  v
-           ADMIN APPROVAL
-                  |
-                  v
-          PAYMENT STATUS CHECK
-                  |
-                  v
-           TEXT CHUNKING
-                  |
-                  v
-         OPENAI EMBEDDINGS
-                  |
-                  v
-          SUPABASE DATABASE
-                  |
-                  v
-              PGVECTOR
-                  |
-                  v
-           SEMANTIC SEARCH
-                  |
-                  v
-          RELEVANT KNOWLEDGE
+    style A fill:#2563eb,color:#fff
+    style B fill:#6d28d9,color:#fff
+    style I fill:#ea580c,color:#fff
+    style K fill:#059669,color:#fff
+    style M fill:#0891b2,color:#fff
 ```
 
 ---
 
-## Project Structure
-
-The project uses the Next.js App Router architecture.
+## 📂 Project Structure
 
 ```text
-feedvault/
+FeedVault/
 │
 ├── public/
+│   └── feedvault-color-workflow.gif
 │
 ├── src/
 │   └── app/
@@ -179,23 +188,21 @@ feedvault/
 └── tsconfig.json
 ```
 
-*This is a simplified overview. Additional application files and components are present in the repository.*
+*Simplified project structure. Additional application components and files are available in the repository.*
 
 ---
 
-## Getting Started
-
-Follow these instructions to run FeedVault locally.
+## 🚀 Getting Started
 
 ### Prerequisites
 
-You will need:
+Before running FeedVault, make sure you have:
 
-- Node.js
-- npm
-- Git
-- A Supabase account and project
-- An OpenAI API key
+- Node.js installed.
+- npm installed.
+- Git installed.
+- A Supabase project.
+- An OpenAI API key.
 
 ### 1. Clone the repository
 
@@ -203,7 +210,7 @@ You will need:
 git clone https://github.com/srivarshithdaladuli/Feed-Vault.git
 ```
 
-### 2. Navigate to the project
+### 2. Enter the project directory
 
 ```bash
 cd Feed-Vault
@@ -217,9 +224,7 @@ npm install
 
 ### 4. Configure environment variables
 
-Create a `.env.local` file in the root directory.
-
-Use the following configuration:
+Create a `.env.local` file in the project root.
 
 ```env
 NEXT_PUBLIC_SUPABASE_URL=
@@ -228,23 +233,23 @@ SUPABASE_SECRET_KEY=
 OPENAI_API_KEY=
 ```
 
-Add your own credentials.
+Add your own Supabase and OpenAI credentials.
 
-Never commit `.env.local` or expose secret API keys in client-side code.
+**Never commit `.env.local` or expose secret API keys in browser-side code.**
 
 ### 5. Configure Supabase
 
-Create a Supabase project and configure:
+Create a Supabase project and configure the required:
 
-- PostgreSQL database.
-- Supabase authentication.
-- Required database tables and relationships.
+- PostgreSQL database tables.
+- Authentication.
 - Row Level Security policies.
 - Private document storage bucket.
 - pgvector extension.
-- Required SQL functions and vector indexes.
+- Vector search function.
+- Database indexes and relationships.
 
-The application requires the FeedVault database schema and SQL functions. Follow the database setup instructions as they are added to the repository.
+The application requires the FeedVault database schema and SQL functions. Database setup documentation and reproducible migrations are important areas for further contribution.
 
 ### 6. Start the development server
 
@@ -252,15 +257,13 @@ The application requires the FeedVault database schema and SQL functions. Follow
 npm run dev
 ```
 
-Open:
+Open your browser:
 
 http://localhost:3000
 
-The application should now be available locally.
-
 ---
 
-## Available Commands
+## ⚙️ Available Commands
 
 | Command | Description |
 |---|---|
@@ -268,232 +271,194 @@ The application should now be available locally.
 | `npm run build` | Build the application |
 | `npm run start` | Start production server |
 | `npm run lint` | Run ESLint |
-| `npx tsc --noEmit` | Check TypeScript types |
+| `npx tsc --noEmit` | TypeScript validation |
 
 ---
 
-## Database Overview
+## 🗄️ Database Overview
 
-FeedVault uses Supabase PostgreSQL for storing application data.
+FeedVault uses Supabase PostgreSQL.
 
-The current database includes the following core tables:
-
-| Table | Purpose |
+| Table | Description |
 |---|---|
 | `profiles` | User profiles and roles |
 | `contributions` | Knowledge contributions |
 | `knowledge_documents` | Uploaded document metadata and extracted text |
-| `bitcoin_payments` | Bitcoin payment records |
-| `financial_ledger` | Financial transaction records |
-| `ai_activity` | AI-related activity records |
-| `knowledge_chunks` | Text chunks and vector embeddings |
+| `bitcoin_payments` | Payment records |
+| `financial_ledger` | Financial records |
+| `ai_activity` | AI-related activity |
+| `knowledge_chunks` | Text chunks and embeddings |
 
-### Vector Search
+### Vector Search Configuration
 
-FeedVault uses pgvector to store and search document embeddings.
-
-Current embedding configuration:
-
-- Model: `text-embedding-3-small`
-- Dimensions: 1536
-- Similarity search: PostgreSQL pgvector
-- Index: HNSW
-
-The semantic search workflow uses a similarity threshold and returns relevant knowledge chunks.
+| Setting | Configuration |
+|---|---|
+| Embedding model | text-embedding-3-small |
+| Vector dimensions | 1536 |
+| Vector extension | pgvector |
+| Index type | HNSW |
+| Search method | Similarity matching |
 
 ---
 
-## Current Development Status
+## 📈 Development Roadmap
 
-FeedVault is an active open-source development project.
+FeedVault is actively being developed. Here is the current direction.
 
-The following features have been implemented in the current development version:
+### Implemented
 
-- [x] Next.js and TypeScript application foundation
+- [x] Next.js and TypeScript foundation
 - [x] Supabase authentication integration
-- [x] User profiles and contribution workflows
+- [x] User profiles and contribution records
 - [x] Document upload support
 - [x] PDF, DOCX, and TXT text extraction
-- [x] Document processing status tracking
+- [x] Document processing status
 - [x] Text chunking
 - [x] OpenAI embedding generation
-- [x] Supabase pgvector integration
-- [x] Semantic knowledge search API
-- [x] Administrative knowledge indexing workflow
+- [x] pgvector integration
+- [x] Semantic search API
+- [x] Administrative indexing workflow
 - [x] Bitcoin testnet payment records and workflow
 
-### Future Development Roadmap
+### Planned
 
-- [ ] Complete production-ready database setup documentation
+- [ ] Complete database setup documentation and migrations
 - [ ] Independent Bitcoin on-chain payment verification
-- [ ] Complete BTCPay Server production integration
-- [ ] Stronger knowledge access and purchase entitlements
+- [ ] Production-ready BTCPay Server integration
+- [ ] Knowledge purchase and access entitlements
 - [ ] Contributor revenue-sharing system
-- [ ] Subscription and membership plans
+- [ ] Subscription plans
 - [ ] Paid knowledge collections
-- [ ] Public developer API
-- [ ] Advanced knowledge discovery
-- [ ] OCR support for scanned documents
+- [ ] Developer API
+- [ ] OCR for scanned documents
 - [ ] Malware scanning for uploaded files
-- [ ] Automated testing and security audits
+- [ ] Automated testing
+- [ ] Security audit
 - [ ] Production deployment and monitoring
 
 ---
 
-## Monetization Vision
+## 💼 Business and Monetization Opportunities
 
-FeedVault is designed with the potential to support a knowledge marketplace.
+FeedVault has the potential to evolve into a knowledge marketplace and AI-powered information platform.
 
-Possible future business models include:
+Possible business models include:
 
-**Individual subscriptions**
+| Opportunity | Description |
+|---|---|
+| Individual subscriptions | Paid access to advanced search features |
+| Knowledge marketplace | Access to curated knowledge collections |
+| Enterprise solutions | Private organizational knowledge search |
+| Developer API | Semantic search integration for applications |
+| Contributor rewards | Revenue sharing with knowledge contributors |
 
-Users pay for access to advanced knowledge discovery and search features.
-
-**Knowledge marketplace**
-
-Contributors can publish useful research and knowledge collections for others to access.
-
-**Enterprise knowledge search**
-
-Organizations can use FeedVault to search internal documents and knowledge bases.
-
-**Developer API**
-
-Developers can integrate FeedVault's knowledge search capabilities into their own applications.
-
-**Contributor rewards**
-
-A future revenue-sharing system could reward contributors whose knowledge provides value to the platform.
-
-These are proposed business models, not currently operational revenue streams.
+These are future business opportunities, not currently operational revenue streams.
 
 ---
 
-## Security
+## 🤝 Contributing
 
-Security is important for a knowledge platform.
-
-Current security-related features include:
-
-- Supabase authentication.
-- Row Level Security policies.
-- Private document storage.
-- Server-side handling of privileged Supabase credentials.
-- Input validation for knowledge search.
-- Administrative role checks for indexing operations.
-
-Before production use, additional security work is necessary.
-
-This includes independent Bitcoin transaction verification, stricter knowledge access entitlements, upload security, rate limiting, and a comprehensive security review.
-
-Please do not use real payment funds or sensitive production information with the current development version.
-
----
-
-## Contributing
-
-FeedVault is open source, and contributions are welcome.
-
-Developers, AI engineers, database developers, security researchers, designers, and anyone interested in knowledge management can contribute.
+We welcome developers, designers, AI engineers, database developers, security researchers, and anyone interested in building better knowledge systems.
 
 ### How to contribute
 
-1. Fork this repository.
-2. Clone your fork.
-3. Create a feature branch.
-4. Make your changes.
-5. Test your implementation.
-6. Commit your changes.
-7. Open a Pull Request.
+**1. Fork the repository**
 
-Example:
+Create your own fork on GitHub.
+
+**2. Clone your fork**
+
+```bash
+git clone https://github.com/YOUR_USERNAME/Feed-Vault.git
+cd Feed-Vault
+```
+
+**3. Create a feature branch**
 
 ```bash
 git checkout -b feature/your-feature
 ```
 
-Commit your changes:
+**4. Make your changes**
+
+Improve the application, fix bugs, or implement a feature.
+
+**5. Run checks**
+
+```bash
+npx tsc --noEmit
+npm run lint
+```
+
+**6. Commit your changes**
 
 ```bash
 git add .
-git commit -m "Add your feature"
+git commit -m "Describe your changes"
 ```
 
-Push your branch:
+**7. Push your branch**
 
 ```bash
 git push origin feature/your-feature
 ```
 
-Then open a Pull Request on GitHub.
+Then open a Pull Request on the original repository.
 
-### Contribution Ideas
+### 💡 Contribution Ideas
 
 - Improve semantic search relevance.
-- Optimize vector database queries.
+- Optimize pgvector queries.
 - Improve document extraction.
-- Add new supported document formats.
-- Improve user interface and experience.
-- Implement payment verification.
-- Improve application security.
+- Add OCR support.
+- Improve the user interface.
+- Implement Bitcoin payment verification.
+- Improve security and access controls.
 - Add automated tests.
 - Improve documentation.
 
-Please discuss major changes through GitHub Issues before submitting large Pull Requests.
+For major changes, open an issue first to discuss your proposed implementation.
 
 ---
 
-## For Developers and Potential Project Partners
+## 🔐 Security
 
-FeedVault is a codebase for developers and teams interested in building AI-powered knowledge systems.
+Security is an ongoing development priority.
 
-The repository provides a starting point for exploring:
+Current security measures include Supabase authentication, database Row Level Security, private document storage, server-side privileged credentials, and input validation.
 
-- AI-based knowledge processing.
-- Document extraction pipelines.
-- Vector databases.
-- Semantic search.
-- Supabase integration.
-- Bitcoin payment workflows.
-- Knowledge marketplace architecture.
+Before production use, additional work is needed around payment verification, access entitlements, upload security, rate limiting, and security testing.
 
-The project is available publicly under the MIT License.
-
-Organizations and developers interested in collaboration, customization, integration, or further development are welcome to explore the repository and get in touch.
+Please do not use real payment funds or sensitive production information with the current development version.
 
 ---
 
-## License
+## 📜 License
 
-FeedVault is released under the MIT License.
+FeedVault is released under the **MIT License**.
 
-You are free to use, modify, distribute, and build commercial applications using the project, subject to the license terms.
+You can use, modify, distribute, and build commercial applications using the project, subject to the license terms.
 
-See the [LICENSE](LICENSE) file for details.
-
----
-
-## Support and Contact
-
-**GitHub Repository:**
-
-https://github.com/srivarshithdaladuli/Feed-Vault
-
-For questions, feature requests, bug reports, and collaboration:
-
-- Open a GitHub Issue.
-- Submit a Pull Request.
-- Start a GitHub Discussion if enabled.
+See [LICENSE](LICENSE).
 
 ---
 
-## Vision
+## 🌍 Connect and Collaborate
 
-**Make knowledge easier to contribute, discover, and use.**
+**GitHub:** https://github.com/srivarshithdaladuli/Feed-Vault
 
-FeedVault aims to build an ecosystem where valuable information becomes accessible through intelligent search and AI-powered knowledge discovery.
+- ⭐ Star the repository if you find it useful.
+- 🐛 Report bugs through GitHub Issues.
+- 💡 Suggest new features.
+- 🤝 Contribute through Pull Requests.
+- 🚀 Explore opportunities to build on FeedVault.
 
-Built with an open-source mindset. Developed for the future of knowledge sharing.
+---
 
-**Star the repository if you find FeedVault interesting!**
+<p align="center">
+  <strong>FeedVault</strong>
+  <br>
+  Make knowledge easier to contribute, discover, and use.
+  <br><br>
+  <em>Built with an open-source mindset.</em>
+</p>
